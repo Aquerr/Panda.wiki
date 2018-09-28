@@ -2,7 +2,7 @@
 
 ✔️ **!pomoc** · wszyscy · _wyświetla spis dostępnych rang_
 
-✔️ **!gif (txt)** · wszyscy · _wysyła gif'a_
+✔️ **!gif (txt)** · wszyscy · _wysyła gifa_
 
 ✖️ **!ranga (nazwa)** · wszyscy · _ustawia rangę_
 
