@@ -1,4 +1,4 @@
-## Dostępność · Komenda · Wymagana ranga · Opis
+### Dostępność · Komenda · Wymagana ranga · Opis
 
 ✔️ **!pomoc** · wszyscy · _wyświetla spis dostępnych rang_
 
